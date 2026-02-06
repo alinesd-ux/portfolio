@@ -1,0 +1,27 @@
+.galeria{
+    margin: 2rem;
+    height: 40em;
+    gap: 0.5em;
+    display: flex;
+}
+
+.galeria div{
+    flex: 1;
+    background-size:cover;
+    background-position: center right;
+    transition: all 1s cubic-bezier(0,1.27,.89,.81);
+}
+
+.galeria div:hover{
+    flex: 5;
+}
+
+.galeria:hover div:not(:hover){
+    filter: grayscale(100%);
+    filter: blur(5px);
+    filter:invert(100%);
+}
+
+body{
+    cursor: url("./pngtree-alphabet-a-for-apple-png-image_19971203.png.cur"), auto;
+}
